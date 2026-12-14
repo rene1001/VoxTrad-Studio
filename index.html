@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      window.addEventListener(
+        "error",
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === "string" &&
+            event.filename.indexOf("chrome-extension://") === 0
+          ) {
+            event.stopImmediatePropagation();
+            event.preventDefault();
+          }
+        },
+        true
+      );
+    </script>
+    <title>VoxTrad Studio — Traduction &amp; Voix Off en Temps Réel</title>
+    <meta
+      name="description"
+      content="Traduisez vos textes, fichiers audio et vidéos YouTube en voix off téléchargeables (WAV, SRT, MP4) ou en temps réel avec VoxTrad Studio."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="author" content="VoxTrad Studio" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VoxTrad Studio" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="/" />
+    <meta property="og:title" content="VoxTrad Studio — Traduction &amp; Voix Off en Temps Réel" />
+    <meta
+      property="og:description"
+      content="Traduisez vos textes, fichiers audio et vidéos YouTube en voix off téléchargeables (WAV, SRT, MP4) ou en temps réel avec VoxTrad Studio."
+    />
+    <meta property="og:image" content="/src/assets/images/og_voxtrad_banner_1796465880366.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:image:alt" content="VoxTrad Studio — Traduction multilingue et synthèse de voix off" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VoxTrad Studio — Traduction &amp; Voix Off en Temps Réel" />
+    <meta
+      name="twitter:description"
+      content="Traduisez vos textes, fichiers audio et vidéos YouTube en voix off téléchargeables (WAV, SRT, MP4) ou en temps réel avec VoxTrad Studio."
+    />
+    <meta name="twitter:image" content="/src/assets/images/og_voxtrad_banner_1796465880366.jpg" />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "VoxTrad Studio",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "All",
+            "inLanguage": "fr",
+            "description": "Studio de traduction multilingue en temps réel et synthèse de voix off téléchargeable pour texte, audio et vidéos YouTube (WAV 24 kHz, SRT, TXT, MP4).",
+            "featureList": [
+              "Traduction de texte et génération de voix off WAV 24 kHz",
+              "Traduction vocale simultanée en temps réel",
+              "Transcription et doublage de fichiers audio MP3, WAV et WEBM",
+              "Traduction multilingue de vidéos YouTube et assemblage MP4",
+              "Export des sous-titres SRT et scripts TXT"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quels formats d'export audio et vidéo sont disponibles sur VoxTrad Studio ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "VoxTrad Studio permet de télécharger vos voix off au format WAV 24 kHz, vos scripts traduits en TXT, vos sous-titres synchronisés en SRT ainsi que des vidéos doublées au format MP4."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Peut-on traduire directement une vidéo YouTube en plusieurs langues ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Oui, l'onglet YouTube & Vidéo extrait les paroles d'une vidéo YouTube ou d'un fichier vidéo MP4/MOV/WEBM pour générer jusqu'à 6 pistes audio et sous-titres simultanément."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F6F8FC] text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>VoxTrad Studio — Traduction &amp; Voix Off en Temps Réel</h1>
+        <p>
+          Traduisez vos textes, fichiers audio et vidéos YouTube en voix off téléchargeables
+          (WAV 24 kHz, SRT, TXT, MP4) ou en traduction vocale simultanée en temps réel.
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
