@@ -956,6 +956,12 @@ async function startServer() {
     );
   });
 
+  app.get("/googleb971aa6139eaafcf.html", (_req, res) => {
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    res.setHeader("Cache-Control", "public, max-age=3600");
+    res.send("google-site-verification: googleb971aa6139eaafcf.html");
+  });
+
   app.post("/api/translate", async (req, res) => {
     try {
       const { text, sourceLanguage = "auto", targetLanguageLabel, targetLanguageCode, tone } =
